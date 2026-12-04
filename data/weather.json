@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:31:15.082Z",
+  "generatedAt": "2026-12-04T20:30:53.959Z",
   "source": "彩云天气雷达临近预报与中国天气网公开数据（第三方整理）",
   "method": "playwright",
   "locationCount": 43,
@@ -10,14 +10,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -1023,6 +1023,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -1213,19 +1221,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -1369,7 +1369,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -1379,10 +1379,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -1395,23 +1391,27 @@
           0.1,
           0.1,
           0.1,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
-          0,
-          0,
-          0,
-          0,
           0.01,
           0.01,
           0.02,
-          0.03
+          0.03,
+          0.03,
+          0.04,
+          0.05,
+          0.06
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -1429,14 +1429,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -2441,6 +2441,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
         {
           "time": "03",
           "temp": 23,
@@ -2632,19 +2640,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416250,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -2788,7 +2788,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -2798,10 +2798,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -2814,23 +2810,27 @@
           0.1,
           0.1,
           0.1,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -2848,14 +2848,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -3861,6 +3861,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -4051,19 +4059,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -4207,7 +4207,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -4221,10 +4221,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -4233,23 +4229,27 @@
           0.03,
           0.03,
           0.03,
-          0.05
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.03
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.05,
         "rainNow": false,
-        "rainStartsInMin": 225,
+        "rainStartsInMin": 165,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -4267,14 +4267,14 @@
       "name": "珠海",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23.1,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "90%",
+        "humidity": "91%",
         "windDir": "东风",
-        "windScale": "1级",
+        "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -5280,6 +5280,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.1,
+          "humidity": 91,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 22.9,
           "humidity": 90,
@@ -5470,19 +5478,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.2,
-          "humidity": 90,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -5626,7 +5626,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0.03,
@@ -5636,10 +5636,6 @@
           0.03,
           0.03,
           0.03,
-          0.03,
-          0.03,
-          0.03,
-          0.03,
           0.05,
           0.05,
           0.05,
@@ -5652,21 +5648,25 @@
           0.05,
           0.05,
           0.05,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.18
         ],
         "probability": [
           0.56,
           0.56,
-          0.55,
-          0.55,
-          0.56,
-          0.56,
           0.57,
-          0.58
+          0.58,
+          0.6,
+          0.61,
+          0.63,
+          0.65
         ],
         "rainyMinutes2h": 120,
         "dryMinutes2h": 0,
-        "maxIntensity": 0.1,
+        "maxIntensity": 0.18,
         "rainNow": true,
         "rainStartsInMin": 0,
         "rainEndsInMin": null,
@@ -5686,14 +5686,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -6699,6 +6699,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -6889,19 +6897,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -7039,13 +7039,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 256.13,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -7067,14 +7067,14 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.03
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.1
         ],
         "probability": [
-          0.01,
+          0,
           0,
           0,
           0,
@@ -7085,9 +7085,9 @@
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
-        "maxIntensity": 0.03,
+        "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 345,
+        "rainStartsInMin": 285,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -7105,14 +7105,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -8118,6 +8118,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -8308,19 +8316,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -8464,7 +8464,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -8474,10 +8474,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -8490,23 +8486,27 @@
           0.1,
           0.1,
           0.1,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.05
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -8524,14 +8524,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -9537,6 +9537,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -9727,19 +9735,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -9883,7 +9883,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -9893,10 +9893,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -9909,23 +9905,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -9943,14 +9943,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -10956,6 +10956,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -11146,19 +11154,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -11302,7 +11302,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -11312,10 +11312,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -11328,23 +11324,27 @@
           0.1,
           0.1,
           0.1,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -11362,14 +11362,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -12375,6 +12375,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -12565,19 +12573,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -12721,7 +12721,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -12731,10 +12731,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -12747,23 +12743,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -12781,14 +12781,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -13794,6 +13794,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -13984,19 +13992,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -14140,7 +14140,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -14150,10 +14150,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -14166,23 +14162,27 @@
           0.1,
           0.1,
           0.1,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.05
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -14200,14 +14200,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -15213,6 +15213,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -15403,19 +15411,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416250,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -15559,7 +15559,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -15569,10 +15569,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -15585,23 +15581,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -15619,14 +15619,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -16632,6 +16632,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -16822,19 +16830,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -16978,7 +16978,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -16988,10 +16988,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -17004,23 +17000,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -17038,14 +17038,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -18051,6 +18051,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -18241,19 +18249,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -18397,7 +18397,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -18411,10 +18411,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -18423,23 +18419,27 @@
           0.1,
           0.1,
           0.1,
-          0.08
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.05
         ],
         "probability": [
-          0,
-          0,
-          0,
-          0,
           0.01,
           0.01,
           0.02,
-          0.03
+          0.03,
+          0.03,
+          0.04,
+          0.05,
+          0.06
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 225,
+        "rainStartsInMin": 165,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -18457,14 +18457,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -19470,6 +19470,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -19660,19 +19668,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -19816,7 +19816,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -19830,10 +19830,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -19842,23 +19838,27 @@
           0.03,
           0.03,
           0.03,
-          0.05
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.03
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.05,
         "rainNow": false,
-        "rainStartsInMin": 225,
+        "rainStartsInMin": 165,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -19876,14 +19876,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -20889,6 +20889,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -21079,19 +21087,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416250,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -21235,7 +21235,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -21245,10 +21245,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -21261,23 +21257,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -21295,14 +21295,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -22308,6 +22308,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -22498,19 +22506,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -22654,7 +22654,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -22664,10 +22664,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -22680,23 +22676,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -22714,14 +22714,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -23727,6 +23727,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -23917,19 +23925,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412672,
+        "serverTime": 1796416251,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -24073,7 +24073,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -24083,10 +24083,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -24099,23 +24095,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -24133,14 +24133,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -25146,6 +25146,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -25336,19 +25344,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -25492,7 +25492,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -25502,10 +25502,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -25518,23 +25514,27 @@
           0.1,
           0.1,
           0.1,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
-          0,
-          0,
-          0,
-          0,
           0.01,
           0.01,
           0.02,
-          0.03
+          0.03,
+          0.03,
+          0.04,
+          0.05,
+          0.06
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -25552,14 +25552,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -26565,6 +26565,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21,
           "humidity": 95,
@@ -26755,19 +26763,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -26911,7 +26911,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -26921,10 +26921,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -26937,23 +26933,27 @@
           0.1,
           0.1,
           0.1,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.05
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -26971,14 +26971,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -27984,6 +27984,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -28174,19 +28182,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -28330,7 +28330,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -28340,10 +28340,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -28356,23 +28352,27 @@
           0.1,
           0.1,
           0.1,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.1,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -28390,14 +28390,14 @@
       "name": "番禺",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "84%",
         "windDir": "东南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -29403,6 +29403,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.9,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23,
           "humidity": 83,
@@ -29593,19 +29601,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 24.6,
-          "humidity": 75,
-          "rainMm": 0,
-          "windDir": "南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -29749,7 +29749,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -29759,10 +29759,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -29775,23 +29771,27 @@
           0.13,
           0.13,
           0.13,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
-          0.02,
-          0.03,
-          0.04,
-          0.05,
           0.06,
           0.07,
           0.08,
-          0.09
+          0.09,
+          0.11,
+          0.12,
+          0.14,
+          0.15
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -29809,14 +29809,14 @@
       "name": "广州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21,
-        "weather": "雾",
-        "weatherCode": "d18",
+        "temp": 20.9,
+        "weather": "阴",
+        "weatherCode": "d02",
         "humidity": "95%",
-        "windDir": "西北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -30821,6 +30821,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 20.9,
+          "humidity": 95,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
         {
           "time": "03",
           "temp": 21,
@@ -31012,19 +31020,11 @@
           "rainMm": 0,
           "windDir": "北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 20.8,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -31168,7 +31168,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -31182,10 +31182,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -31194,23 +31190,27 @@
           0.03,
           0.03,
           0.03,
-          0.05
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.03
         ],
         "probability": [
-          0.05,
-          0.06,
-          0.07,
-          0.09,
           0.1,
           0.12,
           0.14,
-          0.16
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.05,
         "rainNow": false,
-        "rainStartsInMin": 225,
+        "rainStartsInMin": 165,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -31228,14 +31228,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -32241,6 +32241,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -32431,19 +32439,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -32581,13 +32581,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 265.65,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -32605,31 +32605,31 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
           0.03,
-          0.08
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.05
         ],
         "probability": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
           0.01,
           0.01,
-          0.01,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02
+          0
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": 285,
+        "rainStartsInMin": 225,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -32647,14 +32647,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -33660,6 +33660,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -33850,19 +33858,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412673,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -34000,22 +34000,18 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 256.89,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -34032,25 +34028,29 @@
           0.03,
           0.03,
           0.03,
-          0.03
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.05
         ],
         "probability": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
           0.01,
           0.01,
-          0.01,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02
+          0
         ],
-        "rainyMinutes2h": 15,
-        "dryMinutes2h": 105,
-        "maxIntensity": 0.03,
+        "rainyMinutes2h": 75,
+        "dryMinutes2h": 45,
+        "maxIntensity": 0.05,
         "rainNow": false,
-        "rainStartsInMin": 105,
+        "rainStartsInMin": 45,
         "rainEndsInMin": null,
-        "trend": "none",
+        "trend": "up",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -34066,14 +34066,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -35079,6 +35079,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -35269,19 +35277,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -35419,13 +35419,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 260.05,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -35447,27 +35447,27 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.1
         ],
         "probability": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
           0.01,
           0.01,
-          0.01,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02
+          0
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 345,
+        "rainStartsInMin": 285,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -35485,14 +35485,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -36498,6 +36498,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -36688,21 +36696,13 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
-        "description": "最近的降雨带在东边48公里外呢",
+        "description": "最近的降雨带在东边58公里外呢",
         "probability": [
           0,
           0,
@@ -36838,19 +36838,15 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 48.38,
+        "nearestRainKm": 58.22,
         "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0.03,
-          0.03,
-          0.03,
-          0,
           0,
           0,
           0,
@@ -36870,25 +36866,29 @@
           0.05,
           0.05,
           0.05,
-          0.08
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.13
         ],
         "probability": [
-          0.31,
-          0.35,
-          0.39,
-          0.42,
           0.46,
           0.49,
           0.51,
-          0.53
+          0.53,
+          0.55,
+          0.56,
+          0.57,
+          0.58
         ],
-        "rainyMinutes2h": 45,
-        "dryMinutes2h": 75,
-        "maxIntensity": 0.08,
-        "rainNow": true,
-        "rainStartsInMin": 0,
-        "rainEndsInMin": 45,
-        "trend": "down",
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
+        "maxIntensity": 0.13,
+        "rainNow": false,
+        "rainStartsInMin": 105,
+        "rainEndsInMin": null,
+        "trend": "none",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -36904,14 +36904,14 @@
       "name": "深圳",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.2,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "83%",
         "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -37917,6 +37917,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.2,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 82,
@@ -38107,19 +38115,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 76,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -38257,13 +38257,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 262.92,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -38285,27 +38285,27 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.1
         ],
         "probability": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
           0.01,
           0.01,
-          0.01,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02
+          0
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.13,
         "rainNow": false,
-        "rainStartsInMin": 345,
+        "rainStartsInMin": 285,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -38323,14 +38323,14 @@
       "name": "珠海",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23.1,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "90%",
+        "humidity": "91%",
         "windDir": "东风",
-        "windScale": "1级",
+        "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -39336,6 +39336,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.1,
+          "humidity": 91,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 22.9,
           "humidity": 90,
@@ -39526,19 +39534,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.2,
-          "humidity": 90,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -39682,16 +39682,12 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0.03,
           0.03,
           0.03,
-          0.03,
-          0.03,
-          0.03,
-          0.03,
           0.05,
           0.05,
           0.05,
@@ -39708,25 +39704,29 @@
           0.08,
           0.08,
           0.08,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.13
         ],
         "probability": [
           0.56,
           0.56,
-          0.55,
-          0.55,
-          0.56,
-          0.56,
           0.57,
-          0.58
+          0.58,
+          0.6,
+          0.61,
+          0.63,
+          0.65
         ],
         "rainyMinutes2h": 120,
         "dryMinutes2h": 0,
-        "maxIntensity": 0.1,
+        "maxIntensity": 0.13,
         "rainNow": true,
         "rainStartsInMin": 0,
         "rainEndsInMin": null,
-        "trend": "steady",
+        "trend": "up",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -39742,14 +39742,14 @@
       "name": "珠海",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
+        "temp": 23.1,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "90%",
+        "humidity": "91%",
         "windDir": "东风",
-        "windScale": "1级",
+        "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -40755,6 +40755,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.1,
+          "humidity": 91,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 22.9,
           "humidity": 90,
@@ -40945,19 +40953,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.2,
-          "humidity": 90,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -41101,13 +41101,9 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0.03,
-          0.03,
-          0.03,
-          0.05,
           0.05,
           0.05,
           0.05,
@@ -41127,17 +41123,21 @@
           0.05,
           0.05,
           0.05,
-          0.13
+          0.13,
+          0.13,
+          0.13,
+          0.13,
+          0.08
         ],
         "probability": [
           0.56,
           0.56,
-          0.55,
-          0.55,
-          0.56,
-          0.56,
           0.57,
-          0.58
+          0.58,
+          0.6,
+          0.61,
+          0.63,
+          0.65
         ],
         "rainyMinutes2h": 120,
         "dryMinutes2h": 0,
@@ -41161,14 +41161,14 @@
       "name": "金湾",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.9,
-        "weather": "阴",
-        "weatherCode": "d02",
-        "humidity": "90%",
+        "temp": 23.1,
+        "weather": "多云",
+        "weatherCode": "d01",
+        "humidity": "91%",
         "windDir": "东风",
-        "windScale": "1级",
+        "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -42174,6 +42174,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.1,
+          "humidity": 91,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 22.9,
           "humidity": 90,
@@ -42364,19 +42372,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.2,
-          "humidity": 90,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -42520,13 +42520,9 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0,
-          0,
-          0,
-          0.03,
           0.03,
           0.03,
           0.03,
@@ -42546,25 +42542,29 @@
           0.08,
           0.08,
           0.08,
-          0.1
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.05
         ],
         "probability": [
           0.56,
           0.56,
-          0.55,
-          0.55,
-          0.56,
-          0.56,
           0.57,
-          0.58
+          0.58,
+          0.6,
+          0.61,
+          0.63,
+          0.65
         ],
-        "rainyMinutes2h": 75,
-        "dryMinutes2h": 45,
+        "rainyMinutes2h": 120,
+        "dryMinutes2h": 0,
         "maxIntensity": 0.1,
-        "rainNow": false,
-        "rainStartsInMin": 45,
+        "rainNow": true,
+        "rainStartsInMin": 0,
         "rainEndsInMin": null,
-        "trend": "up",
+        "trend": "steady",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -42580,14 +42580,14 @@
       "name": "汕头",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.6,
+        "temp": 22.3,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "83%",
-        "windDir": "东北风",
+        "humidity": "84%",
+        "windDir": "南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:05"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -43592,6 +43592,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 22.3,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东南风",
+          "windLevel": 1
+        },
         {
           "time": "03",
           "temp": 22.6,
@@ -43783,21 +43791,13 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23,
-          "humidity": 72,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
-        "description": "未来两小时不会有雨。夜深了，注意休息哦～",
+        "description": "您东北8公里正在下小雨哦",
         "probability": [
           0,
           0,
@@ -43933,19 +43933,15 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 7.62,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0,
-          0,
-          0,
-          0.03,
           0.03,
           0.03,
           0.03,
@@ -43965,25 +43961,29 @@
           0.03,
           0.03,
           0.03,
-          0
+          0,
+          0,
+          0,
+          0,
+          0.03
         ],
         "probability": [
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.01
+          0.01,
+          0.02,
+          0.03,
+          0.05,
+          0.06
         ],
-        "rainyMinutes2h": 75,
-        "dryMinutes2h": 45,
+        "rainyMinutes2h": 105,
+        "dryMinutes2h": 15,
         "maxIntensity": 0.03,
-        "rainNow": false,
-        "rainStartsInMin": 45,
-        "rainEndsInMin": null,
-        "trend": "up",
+        "rainNow": true,
+        "rainStartsInMin": 0,
+        "rainEndsInMin": 105,
+        "trend": "steady",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -43999,14 +43999,14 @@
       "name": "麻章",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.6,
         "weather": "多云",
         "weatherCode": "d01",
-        "humidity": "99%",
+        "humidity": "100%",
         "windDir": "东风",
         "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -45012,6 +45012,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.6,
+          "humidity": 100,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 100,
@@ -45202,19 +45210,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.6,
-          "humidity": 83,
-          "rainMm": 0,
-          "windDir": "东北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416252,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -45358,13 +45358,9 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0.03,
-          0.03,
-          0.03,
-          0.05,
           0.05,
           0.05,
           0.05,
@@ -45384,14 +45380,18 @@
           0.05,
           0.05,
           0.05,
-          0.03
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0
         ],
         "probability": [
-          0.06,
-          0.04,
-          0.03,
-          0.02,
           0.01,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
@@ -45401,8 +45401,8 @@
         "maxIntensity": 0.08,
         "rainNow": true,
         "rainStartsInMin": 0,
-        "rainEndsInMin": null,
-        "trend": "up",
+        "rainEndsInMin": 345,
+        "trend": "steady",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -45418,14 +45418,14 @@
       "name": "蓬江",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.7,
+        "temp": 23.6,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "82%",
-        "windDir": "东北风",
+        "windDir": "东风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -46431,6 +46431,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.6,
+          "humidity": 82,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 23.6,
           "humidity": 83,
@@ -46621,19 +46629,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 24.5,
-          "humidity": 77,
-          "rainMm": 0,
-          "windDir": "西风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -46777,7 +46777,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -46795,31 +46795,31 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
           0.03,
-          0.08
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.05
         ],
         "probability": [
-          0.02,
-          0.02,
-          0.03,
-          0.03,
           0.03,
           0.03,
           0.04,
-          0.04
+          0.04,
+          0.05,
+          0.05,
+          0.05,
+          0.05
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": 285,
+        "rainStartsInMin": 225,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -46837,14 +46837,14 @@
       "name": "东莞",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.1,
+        "temp": 22.8,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "82%",
+        "humidity": "84%",
         "windDir": "东北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -47849,6 +47849,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 22.7,
+          "humidity": 84,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
         {
           "time": "03",
           "temp": 23,
@@ -48040,19 +48048,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.4,
-          "humidity": 80,
-          "rainMm": 0,
-          "windDir": "东北风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -48196,7 +48196,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -48222,7 +48222,7 @@
           0,
           0,
           0,
-          0
+          0.08
         ],
         "probability": [
           0,
@@ -48236,9 +48236,9 @@
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
-        "maxIntensity": 0,
+        "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": null,
+        "rainStartsInMin": 345,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -48256,14 +48256,14 @@
       "name": "南海",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.8,
+        "temp": 22.6,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "84%",
-        "windDir": "北风",
-        "windScale": "0级",
+        "humidity": "88%",
+        "windDir": "南风",
+        "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -49268,6 +49268,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 22.7,
+          "humidity": 86,
+          "rainMm": 0,
+          "windDir": "西北风",
+          "windLevel": 1
+        },
         {
           "time": "03",
           "temp": 22.8,
@@ -49459,19 +49467,11 @@
           "rainMm": 0,
           "windDir": "",
           "windLevel": 0
-        },
-        {
-          "time": "03",
-          "temp": 23.4,
-          "humidity": 83,
-          "rainMm": 0,
-          "windDir": "",
-          "windLevel": 0
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -49615,7 +49615,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -49644,14 +49644,14 @@
           0
         ],
         "probability": [
-          0.02,
-          0.04,
-          0.05,
-          0.06,
           0.08,
           0.1,
           0.12,
-          0.14
+          0.14,
+          0.17,
+          0.2,
+          0.24,
+          0.27
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
@@ -49675,14 +49675,14 @@
       "name": "惠州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "79%",
+        "humidity": "81%",
         "windDir": "东南风",
         "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -50687,6 +50687,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 23.1,
+          "humidity": 81,
+          "rainMm": 0,
+          "windDir": "东南风",
+          "windLevel": 2
+        },
         {
           "time": "03",
           "temp": 23.3,
@@ -50878,19 +50886,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 22.4,
-          "humidity": 89,
-          "rainMm": 0,
-          "windDir": "东南风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -51028,13 +51028,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 204.53,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -51056,10 +51056,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
+          0.03,
+          0.03,
+          0.03,
+          0.03,
           0.03
         ],
         "probability": [
@@ -51076,7 +51076,7 @@
         "dryMinutes2h": 120,
         "maxIntensity": 0.03,
         "rainNow": false,
-        "rainStartsInMin": 345,
+        "rainStartsInMin": 285,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -51094,14 +51094,14 @@
       "name": "茂名",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.8,
+        "temp": 23.5,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "87%",
+        "humidity": "88%",
         "windDir": "东风",
         "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -52106,6 +52106,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 23.5,
+          "humidity": 88,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
         {
           "time": "03",
           "temp": 23.9,
@@ -52297,19 +52305,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 82,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -52453,7 +52453,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -52475,11 +52475,11 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.05
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.08
         ],
         "probability": [
           0,
@@ -52493,9 +52493,9 @@
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
-        "maxIntensity": 0.05,
+        "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": 345,
+        "rainStartsInMin": 285,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -52513,14 +52513,14 @@
       "name": "韶关",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22.5,
+        "temp": 22.7,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "84%",
+        "humidity": "82%",
         "windDir": "南风",
         "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -53525,6 +53525,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 22.5,
+          "humidity": 83,
+          "rainMm": 0,
+          "windDir": "南风",
+          "windLevel": 3
+        },
         {
           "time": "03",
           "temp": 22.6,
@@ -53716,19 +53724,11 @@
           "rainMm": 0,
           "windDir": "东南风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 18.6,
-          "humidity": 95,
-          "rainMm": 0,
-          "windDir": "东南风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -53872,7 +53872,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -53882,10 +53882,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
@@ -53894,6 +53890,10 @@
           0.03,
           0.03,
           0.03,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08,
           0.08,
           0.08,
@@ -53901,20 +53901,20 @@
           0.08
         ],
         "probability": [
-          0.06,
-          0.07,
-          0.08,
-          0.1,
           0.12,
           0.14,
           0.16,
-          0.19
+          0.19,
+          0.22,
+          0.26,
+          0.3,
+          0.34
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
+        "rainyMinutes2h": 15,
+        "dryMinutes2h": 105,
         "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": 165,
+        "rainStartsInMin": 105,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -53932,14 +53932,14 @@
       "name": "潮州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21.2,
+        "temp": 21.1,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "87%",
-        "windDir": "东北风",
+        "windDir": "北风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -54944,6 +54944,14 @@
         }
       ],
       "observed": [
+        {
+          "time": "04",
+          "temp": 21.1,
+          "humidity": 87,
+          "rainMm": 0,
+          "windDir": "北风",
+          "windLevel": 2
+        },
         {
           "time": "03",
           "temp": 21.3,
@@ -55135,25 +55143,17 @@
           "rainMm": 0,
           "windDir": "",
           "windLevel": 0
-        },
-        {
-          "time": "03",
-          "temp": 20.2,
-          "humidity": 93,
-          "rainMm": 0,
-          "windDir": "",
-          "windLevel": 0
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
-        "description": "未来两小时不会有雨。夜深了，注意休息哦～",
+        "description": "32分钟后开始下小雨，但一小时后会停",
         "probability": [
           0,
-          0,
-          0,
+          0.9570834615856316,
+          0.8478481340366746,
           0
         ],
         "precipitation2h": [
@@ -55187,59 +55187,59 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          0.0018,
+          0.0347,
+          0.0605,
+          0.076,
+          0.0822,
+          0.0817,
+          0.0767,
+          0.0698,
+          0.0631,
+          0.0589,
+          0.0572,
+          0.0573,
+          0.0587,
+          0.0605,
+          0.0623,
+          0.0634,
+          0.0639,
+          0.0639,
+          0.0635,
+          0.063,
+          0.0626,
+          0.0623,
+          0.0622,
+          0.0622,
+          0.0623,
+          0.0624,
+          0.0625,
+          0.0625,
+          0.0624,
+          0.0623,
+          0.0622,
+          0.0622,
+          0.0624,
+          0.0629,
+          0.0634,
+          0.0638,
+          0.0639,
+          0.0637,
+          0.0628,
+          0.0612,
+          0.0593,
+          0.0577,
+          0.0571,
+          0.0581,
+          0.0614,
+          0.0674,
+          0.0745,
+          0.0804,
+          0.0827,
+          0.079,
+          0.0668,
+          0.0443,
+          0.0133,
           0,
           0,
           0,
@@ -55278,33 +55278,33 @@
           0,
           0
         ],
-        "rainyMinutes2h": 0,
-        "dryMinutes2h": 120,
-        "maxIntensity": 0,
+        "rainyMinutes2h": 51,
+        "dryMinutes2h": 69,
+        "maxIntensity": 0.083,
         "rainNow": false,
-        "rainStartsInMin": null,
+        "rainStartsInMin": 31,
         "rainEndsInMin": null,
-        "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "trend": "up",
+        "nearestRainKm": 2.83,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
           0.03,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0,
@@ -55323,19 +55323,19 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0.01
+          0.01,
+          0.02,
+          0.04,
+          0.05,
+          0.07
         ],
-        "rainyMinutes2h": 15,
-        "dryMinutes2h": 105,
+        "rainyMinutes2h": 60,
+        "dryMinutes2h": 60,
         "maxIntensity": 0.03,
         "rainNow": false,
-        "rainStartsInMin": 105,
+        "rainStartsInMin": 45,
         "rainEndsInMin": null,
-        "trend": "none",
+        "trend": "steady",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -55351,14 +55351,14 @@
       "name": "梅州",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 21.2,
+        "temp": 21.1,
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "86%",
-        "windDir": "东南风",
+        "windDir": "南风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -56364,6 +56364,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 21.1,
+          "humidity": 86,
+          "rainMm": 0,
+          "windDir": "西风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21.2,
           "humidity": 85,
@@ -56554,21 +56562,13 @@
           "rainMm": 0,
           "windDir": "",
           "windLevel": 0
-        },
-        {
-          "time": "03",
-          "temp": 18,
-          "humidity": 95,
-          "rainMm": 0,
-          "windDir": "西北风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
-        "description": "未来两小时不会有雨。夜深了，注意休息哦～",
+        "description": "您西北25公里正在下小雨哦",
         "probability": [
           0,
           0,
@@ -56704,13 +56704,13 @@
         "rainStartsInMin": null,
         "rainEndsInMin": null,
         "trend": "none",
-        "nearestRainKm": 10000,
-        "nearestRainIntensity": 0,
+        "nearestRainKm": 25,
+        "nearestRainIntensity": 0.1875,
         "localIntensity": 0
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -56739,14 +56739,14 @@
           0
         ],
         "probability": [
-          0,
-          0,
-          0.01,
-          0.01,
           0.01,
           0.02,
           0.02,
-          0.02
+          0.02,
+          0.03,
+          0.03,
+          0.04,
+          0.04
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
@@ -56770,14 +56770,14 @@
       "name": "赤坎",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 23.3,
+        "temp": 23.6,
         "weather": "多云",
         "weatherCode": "d01",
-        "humidity": "99%",
+        "humidity": "100%",
         "windDir": "东风",
         "windScale": "2级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -57783,6 +57783,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 23.6,
+          "humidity": 100,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 23.3,
           "humidity": 100,
@@ -57973,19 +57981,11 @@
           "rainMm": 0,
           "windDir": "东北风",
           "windLevel": 2
-        },
-        {
-          "time": "03",
-          "temp": 23.6,
-          "humidity": 83,
-          "rainMm": 0,
-          "windDir": "东北风",
-          "windLevel": 2
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -58129,13 +58129,9 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
-          0,
-          0,
-          0,
-          0.03,
           0.03,
           0.03,
           0.03,
@@ -58155,25 +58151,29 @@
           0.05,
           0.05,
           0.05,
-          0.05
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.03
         ],
         "probability": [
-          0.06,
-          0.04,
-          0.03,
-          0.02,
           0.01,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
         ],
-        "rainyMinutes2h": 75,
-        "dryMinutes2h": 45,
+        "rainyMinutes2h": 120,
+        "dryMinutes2h": 0,
         "maxIntensity": 0.05,
-        "rainNow": false,
-        "rainStartsInMin": 45,
+        "rainNow": true,
+        "rainStartsInMin": 0,
         "rainEndsInMin": null,
-        "trend": "up",
+        "trend": "steady",
         "nearestRainKm": null,
         "nearestRainIntensity": null,
         "localIntensity": null
@@ -58189,14 +58189,14 @@
       "name": "肇庆",
       "updatedAt": "18:00更新",
       "current": {
-        "temp": 22,
+        "temp": 22.1,
         "weather": "阴",
         "weatherCode": "d02",
-        "humidity": "91%",
-        "windDir": "东北风",
+        "humidity": "93%",
+        "windDir": "西风",
         "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -59202,6 +59202,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.1,
+          "humidity": 92,
+          "rainMm": 0,
+          "windDir": "北风",
+          "windLevel": 1
+        },
+        {
           "time": "03",
           "temp": 21.9,
           "humidity": 92,
@@ -59392,19 +59400,11 @@
           "rainMm": 0,
           "windDir": "西风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 21.5,
-          "humidity": 92,
-          "rainMm": 0,
-          "windDir": "西南风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -59548,7 +59548,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -59574,7 +59574,7 @@
           0,
           0,
           0,
-          0
+          0.05
         ],
         "probability": [
           0,
@@ -59588,9 +59588,9 @@
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
-        "maxIntensity": 0,
+        "maxIntensity": 0.05,
         "rainNow": false,
-        "rainStartsInMin": null,
+        "rainStartsInMin": 345,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
@@ -59612,10 +59612,10 @@
         "weather": "阴",
         "weatherCode": "d02",
         "humidity": "91%",
-        "windDir": "东北风",
-        "windScale": "2级",
+        "windDir": "东风",
+        "windScale": "1级",
         "rain24h": 0,
-        "updatedAt": "12月05日(星期六) 03:10"
+        "updatedAt": "12月05日(星期六) 04:10"
       },
       "hourly": [
         {
@@ -60621,6 +60621,14 @@
       ],
       "observed": [
         {
+          "time": "04",
+          "temp": 22.5,
+          "humidity": 91,
+          "rainMm": 0,
+          "windDir": "东风",
+          "windLevel": 2
+        },
+        {
           "time": "03",
           "temp": 22.5,
           "humidity": 91,
@@ -60811,19 +60819,11 @@
           "rainMm": 0,
           "windDir": "东风",
           "windLevel": 1
-        },
-        {
-          "time": "03",
-          "temp": 23.5,
-          "humidity": 82,
-          "rainMm": 0,
-          "windDir": "东风",
-          "windLevel": 1
         }
       ],
       "nowcast": {
         "source": "彩云天气 · 雷达临近预报",
-        "serverTime": 1796412674,
+        "serverTime": 1796416253,
         "datasource": "radar",
         "description": "未来两小时不会有雨。夜深了，注意休息哦～",
         "probability": [
@@ -60967,7 +60967,7 @@
       },
       "nowcastAlt": {
         "source": "Open-Meteo 15分钟临近预报（无Key）",
-        "serverTime": 1796412675,
+        "serverTime": 1796416253,
         "intervalMinutes": 15,
         "precipitation15": [
           0,
@@ -60985,31 +60985,31 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0.03,
           0.03,
           0.03,
           0.03,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
           0.08
         ],
         "probability": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
           0.03,
           0.03,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02,
-          0.02
+          0.03
         ],
         "rainyMinutes2h": 0,
         "dryMinutes2h": 120,
         "maxIntensity": 0.08,
         "rainNow": false,
-        "rainStartsInMin": 285,
+        "rainStartsInMin": 225,
         "rainEndsInMin": null,
         "trend": "none",
         "nearestRainKm": null,
